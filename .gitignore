@@ -1,0 +1,7 @@
+node_modules/
+dist/
+Gemini_Generated_Image_visotmvisotmviso.png
+.DS_Store
+*.log
+.env
+.env.*
